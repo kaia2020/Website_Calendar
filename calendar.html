@@ -1,0 +1,93 @@
+<!-- =========================
+ HUDSON GROCERY CO-OP CALENDAR
+ SHOPIFY-SAFE EMBED
+========================= -->
+
+<style>
+  body {
+    font-family: system-ui, sans-serif;
+  }
+
+  .calendar {
+    max-width: 380px;
+    margin: auto;
+  }
+
+  .calendar-header {
+    text-align: center;
+    font-weight: 700;
+    font-size: 1.2rem;
+    color: #027934;
+    margin-bottom: 0.25rem;
+  }
+
+  /* LEGEND */
+  .calendar-legend {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.85rem;
+    color: #027934;
+    margin-bottom: 0.75rem;
+  }
+
+  .legend-dot {
+    width: 8px;
+    height: 8px;
+    background: #97c93c;
+    border-radius: 50%;
+  }
+
+  .calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 6px;
+  }
+
+  .day {
+    aspect-ratio: 1;
+    background: #f7fbf6;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    font-weight: 500;
+  }
+
+  .day.has-event {
+    background: #eef7ea;
+    cursor: pointer;
+  }
+
+  .day.has-event:hover,
+  .day.has-event:focus {
+    background: #e1f0db;
+    outline: 2px solid #027934;
+    outline-offset: 2px;
+  }
+
+  .event-dot {
+    width: 7px;
+    height: 7px;
+    background: #97c93c;
+    border-radius: 50%;
+    position: absolute;
+    bottom: 6px;
+  }
+
+  /* MODAL */
+  .modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.4);
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+  }
+
+  .modal-content {
+    background: #ffffff;
+    padding: 1
